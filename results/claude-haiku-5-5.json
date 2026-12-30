@@ -1,0 +1,178 @@
+{
+  "note_01": {
+    "result": {
+      "symptoms": [
+        "trockener Reizhusten seit 3 Tagen"
+      ],
+      "medications": [
+        {
+          "name": "Ibuprofen",
+          "dose": "400mg",
+          "status": "uncertain"
+        }
+      ],
+      "allergies_or_warnings": [],
+      "follow_up_actions": [
+        "viel trinken",
+        "Wiedervorstellung bei Fieber > 38.5 C"
+      ],
+      "uncertainty_flags": [
+        "Ibuprofen: Notiz sagt 'Bisher ... b. Bed.' (bei Bedarf); unklar, ob der Patient es aktuell noch einnimmt",
+        "Keine Allergien oder Unverträglichkeiten dokumentiert; Angabe fehlt in der Notiz"
+      ]
+    },
+    "log": {
+      "attempts": 1,
+      "fallback": false,
+      "rejected": [],
+      "latency_s": 4.01,
+      "input_tokens": 1398,
+      "output_tokens": 713,
+      "cost_usd": 0.000496
+    }
+  },
+  "note_02": {
+    "result": {
+      "symptoms": [
+        "Hypertonie, RR heute 148/92 mmHg (links)",
+        "Knöchelödem vor 2 Wochen, Grund für das Absetzen von Amlodipin"
+      ],
+      "medications": [
+        {
+          "name": "Ramipril",
+          "dose": "5mg",
+          "status": "active"
+        },
+        {
+          "name": "Amlodipin",
+          "dose": "5mg",
+          "status": "stopped"
+        },
+        {
+          "name": "HCT",
+          "dose": "12.5mg",
+          "status": "uncertain"
+        }
+      ],
+      "allergies_or_warnings": [
+        "Knöchelödem als Grund für das Absetzen von Amlodipin; ein Zusammenhang mit Amlodipin ist im Notat nicht ausdrücklich festgehalten"
+      ],
+      "follow_up_actions": [
+        "Umstellung auf Ramipril 5mg + HCT 12.5mg besprochen"
+      ],
+      "uncertainty_flags": [
+        "HCT 12.5mg: nur besprochen, keine bestätigte Verordnung; Status unklar",
+        "Amlodipin 5mg vom Patienten selbst abgesetzt; ärztliche Bewertung des Absetzens nicht dokumentiert",
+        "Aktueller Status des Knöchelödems nicht angegeben",
+        "Kein Datum für Folgekontrolle angegeben; Zeitpunkt 'vor 2 Wochen' ist relativ",
+        "Blutdruckwert nur einmalig gemessen (heute)"
+      ]
+    },
+    "log": {
+      "attempts": 1,
+      "fallback": false,
+      "rejected": [],
+      "latency_s": 6.15,
+      "input_tokens": 1415,
+      "output_tokens": 1318,
+      "cost_usd": 0.0008
+    }
+  },
+  "note_03": {
+    "result": {
+      "symptoms": [
+        "Sturz"
+      ],
+      "medications": [],
+      "allergies_or_warnings": [],
+      "follow_up_actions": [
+        "Nachsorgetermin am kommenden Dienstag",
+        "Entlassungsbrief aus dem Krankenhaus anfordern, da noch nicht vorliegend"
+      ],
+      "uncertainty_flags": [
+        "Brief aus dem Krankenhaus liegt noch nicht vor",
+        "Datum des Sturzes nur relativ angegeben (letzte Woche)",
+        "Datum des Nachsorgetermins nur relativ angegeben (kommender Dienstag)",
+        "Informationen stammen aus telefonischer Rückfrage bei Angehörigen",
+        "Keine Medikamentenangaben vorhanden; keine neuen Medikamente bekannt, aktuelle Medikation nicht geklärt"
+      ]
+    },
+    "log": {
+      "attempts": 1,
+      "fallback": false,
+      "rejected": [],
+      "latency_s": 1.85,
+      "input_tokens": 1382,
+      "output_tokens": 280,
+      "cost_usd": 0.000278
+    }
+  },
+  "note_04": {
+    "result": {
+      "symptoms": [
+        "unkomplizierte Zystitis",
+        "Nitrit positiv"
+      ],
+      "medications": [
+        {
+          "name": "Fosfomycin",
+          "dose": "3g",
+          "status": "prescribed"
+        }
+      ],
+      "allergies_or_warnings": [
+        "V.a. Penicillinallergie (Exanthem 2018, nicht gesichert)"
+      ],
+      "follow_up_actions": [
+        "Kontrolle nur bei Persistenz"
+      ],
+      "uncertainty_flags": [
+        "Penicillinallergie nur als Verdacht notiert, nicht gesichert",
+        "Exanthem-Datum 2018 ohne nähere Angaben zur Reaktion",
+        "Kontrolltermin bei Persistenz ohne Zeitangabe"
+      ]
+    },
+    "log": {
+      "attempts": 1,
+      "fallback": false,
+      "rejected": [],
+      "latency_s": 1.61,
+      "input_tokens": 1384,
+      "output_tokens": 237,
+      "cost_usd": 0.000257
+    }
+  },
+  "note_05": {
+    "result": {
+      "symptoms": [],
+      "medications": [
+        {
+          "name": "Metf...",
+          "dose": null,
+          "status": "uncertain"
+        }
+      ],
+      "allergies_or_warnings": [],
+      "follow_up_actions": [
+        "Pause vor KM-CT am 14.05. einhalten (Medikament: Metf...)"
+      ],
+      "uncertainty_flags": [
+        "Notiz unleserlich und unvollstaendig",
+        "Medikamentenname abgeschnitten: 'Metf...' nicht eindeutig zuzuordnen",
+        "Dosierung '1000?' mit Fragezeichen, daher nicht sicher (null)",
+        "Status des Medikaments unklar (Pause vor KM-CT, Einnahme nicht bestaetigt)",
+        "Datum 14.05. unvollstaendig (ohne Jahr) und Termin muss mit der Praxis verifiziert werden",
+        "Unklar, ob es sich um einen Termin oder eine Pause handelt und wie lange die Pause dauert"
+      ]
+    },
+    "log": {
+      "attempts": 1,
+      "fallback": false,
+      "rejected": [],
+      "latency_s": 3.51,
+      "input_tokens": 1366,
+      "output_tokens": 641,
+      "cost_usd": 0.000457
+    }
+  }
+}
