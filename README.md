@@ -31,4 +31,9 @@ Limits: 5 notes are too few to measure accuracy, and the guard checks names, dos
 
 ## Decision log
 
-TODO
+1. **Built first:** the schema and a plain-code guard that checks names, doses and numbers against the note, because an invented dose is the worst error here.
+2. **Biggest tradeoff:** if all attempts fail, the whole note goes to manual review. This is safe, but it also drops the parts that were correct.
+3. **Where AI helped:** Claude Code wrote most of the code and tests. I reviewed the clinical judgement calls, such as keeping HCT `uncertain` because the switch was only "besprochen".
+4. **Where AI fell short:** one run passed 45/45, but repeated runs showed Haiku missing the undated follow-up in `note_03` in 4 of 20 cases. After a clearer date rule it was 0 of 30.
+5. **Model choice:** Haiku 5.5 is the default. It passed the same checks as Opus 5.6 at about 1/30 of the cost, but only Haiku was tested repeatedly.
+6. **With another day:** check the meaning of free text, not only its numbers, and add more notes reviewed by a doctor.
